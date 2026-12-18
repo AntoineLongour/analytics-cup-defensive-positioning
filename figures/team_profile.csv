@@ -1,14 +1,14 @@
-team,line_vs_league_m,block_area_vs_league_m2,shots_vs_expected_per100,pressing_regain_pct,pressing_chains,matches
-Melbourne V FC,1.5,-27.2,0.1,32.3,127,4
-Melbourne City,1.4,45.4,-7.8,43.0,121,3
-Sydney FC,1.3,37.3,2.2,43.2,95,2
-Auckland FC,1.1,-15.7,-0.6,34.5,290,7
-Western United,0.4,-53.1,0.0,36.1,183,4
-Adelaide United,0.1,145.3,3.1,33.0,106,3
-Brisbane FC,-0.3,-91.2,-0.2,29.5,122,3
-Newcastle,-0.6,-97.1,-5.4,15.8,38,1
-Macarthur FC,-0.8,87.2,2.0,20.8,72,2
-Wellington P FC,-0.8,113.6,4.9,33.3,102,3
-CC Mariners,-0.8,-3.0,-1.0,18.6,167,4
-Perth Glory,-1.2,-76.5,0.3,29.7,74,2
-Western Sydney,-1.6,-41.5,0.7,24.3,70,2
+team,line_vs_league_m,stretch_vs_expected_m,shots_vs_expected_per100,pressing_regain_pct,matches
+Melbourne V FC,1.5,-0.0,0.1,32.3,4
+Melbourne City,1.4,-0.4,-7.8,43.0,3
+Sydney FC,1.3,1.2,2.2,43.2,2
+Auckland FC,1.1,0.4,-0.6,34.5,7
+Western United,0.4,-0.6,0.0,36.1,4
+Adelaide United,0.1,1.1,3.1,33.0,3
+Brisbane FC,-0.3,-0.6,-0.2,29.5,3
+Newcastle,-0.6,-2.5,-5.4,15.8,1
+Macarthur FC,-0.8,0.7,2.0,20.8,2
+Wellington P FC,-0.8,1.9,4.9,33.3,3
+CC Mariners,-0.8,-0.8,-1.0,18.6,4
+Perth Glory,-1.2,-0.0,0.3,29.7,2
+Western Sydney,-1.6,-0.2,0.7,24.3,2
